@@ -1,5 +1,8 @@
 # Welcome to my Journal Expo app
-Navigatr to root directory
+
+npx create-next-app@latest journal
+
+Navigate to root directory and copy the the repository files
 
 1. Start the app
 
